@@ -184,6 +184,8 @@ npm i @pmochine/vee-validate-laravel@1
 
 ## Development
 
+The development tools need Node.js 22.22.2 or later in 22.x, 24.15.0 or later in 24.x, or 26 or newer. `.nvmrc` selects Node.js 26. The published package has no Node.js requirement.
+
 ```bash
 npm install
 npm test          # unit tests and type checks
